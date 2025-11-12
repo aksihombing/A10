@@ -1,0 +1,38 @@
+*{
+    text-align: center;
+    margin: auto;
+    background-color: #627dc1;
+}
+
+header{
+    padding: 5%;
+    h1{
+        padding:2%;
+        background-color: #c6ceef;
+        border-radius: 15px;
+    }
+}
+#cookies{
+    padding: 50px;
+}
+p{
+    padding: 10px;
+
+}
+button{
+    width: 200px;
+    padding: 10px;
+    color: rgb(13, 54, 129);
+    background-color: #acd7ec;
+    border: #582b95 solid 2px;
+    border-radius: 10px;
+
+}
+
+footer{
+    p{
+        padding:2%;
+        background-color: #c6ceef;
+        border-radius: 15px;
+    }
+}
